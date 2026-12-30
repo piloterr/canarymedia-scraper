@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://www.canarymedia.com/articles/solar/2026-year-of-lost-solar-north-carolina")
+	params.Set("query", "https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/canarymedia/article?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

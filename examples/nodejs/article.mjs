@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node article.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.canarymedia.com/articles/solar/2026-year-of-lost-solar-north-carolina",
+  "query": "https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/canarymedia/article?${params}`, {

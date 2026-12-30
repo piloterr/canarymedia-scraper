@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://www.canarymedia.com/articles/solar/2026-year-of-lost-solar-north-carolina");
+    "query=" + Uri.EscapeDataString("https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/canarymedia/article?" + query);
 var body = await response.Content.ReadAsStringAsync();

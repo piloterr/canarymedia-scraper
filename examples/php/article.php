@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php article.php
 
 $params = http_build_query([
-    'query' => 'https://www.canarymedia.com/articles/solar/2026-year-of-lost-solar-north-carolina',
+    'query' => 'https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/canarymedia/article?' . $params);

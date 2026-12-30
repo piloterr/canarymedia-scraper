@@ -14,7 +14,7 @@ public class ArticleExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://www.canarymedia.com/articles/solar/2026-year-of-lost-solar-north-carolina");
+        String query = "query=" + enc("https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/canarymedia/article?" + query))

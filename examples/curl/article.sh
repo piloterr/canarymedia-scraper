@@ -5,4 +5,4 @@ set -euo pipefail
 
 curl -sS --fail-with-body -G "https://api.piloterr.com/v2/canarymedia/article" \
   -H "x-api-key: ${PILOTERR_API_KEY}" \
-  --data-urlencode query=https://www.canarymedia.com/articles/solar/2026-year-of-lost-solar-north-carolina
+  --data-urlencode query=https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers
